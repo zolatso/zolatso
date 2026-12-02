@@ -1,5 +1,5 @@
 ## Hi there 👋 
-I'm Tom, a **junior full-stack developer** from London, UK, living in **Marseille**, France.
+I'm Tom, a **junior full-stack developer** from London, UK.
 
 - Currently working on freelance projects including an interactive touchscreen application for Musée Guimet (Paris)
 - 🔭 I recently completed year-long training program specialising in Python with Django.
